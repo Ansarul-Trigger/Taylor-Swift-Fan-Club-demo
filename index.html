@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swifties Hub – Taylor Swift Fan Club</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --primary: #6b4eff;
+  --soft: #f6f5ff;
+  --dark: #1a1a1a;
+  --gray: #666;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--dark);
+  background: #fff;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: var(--soft);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+header p {
+  max-width: 650px;
+  margin: auto;
+  color: var(--gray);
+  font-size: 18px;
+}
+
+.header-btns {
+  margin-top: 25px;
+}
+
+.header-btns a {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn-outline {
+  border: 1px solid var(--primary);
+  color: var(--primary);
+}
+
+/* Section */
+section {
+  padding: 80px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+}
+
+.section-title p {
+  color: var(--gray);
+  margin-top: 10px;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #eee;
+  padding: 30px;
+  border-radius: 16px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.card p {
+  color: var(--gray);
+  font-size: 15px;
+}
+
+/* Courses */
+.price {
+  margin-top: 15px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+/* Community */
+.community {
+  background: var(--soft);
+  border-radius: 24px;
+  padding: 60px;
+  text-align: center;
+}
+
+.community p {
+  max-width: 700px;
+  margin: auto;
+  color: var(--gray);
+  font-size: 18px;
+}
+
+/* Footer */
+footer {
+  background: #fafafa;
+  padding: 40px 20px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--gray);
+}
+
+/* Responsive */
+@media(max-width:768px) {
+  header h1 {
+    font-size: 36px;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header>
+  <h1>Swifties Hub</h1>
+  <p>A fan-powered community where Swifties connect, explore Taylor Swift’s journey, and learn through exclusive courses and ebooks.</p>
+
+  <div class="header-btns">
+    <a href="#" class="btn-primary">Join the Fan Club</a>
+    <a href="#" class="btn-outline">Explore Courses</a>
+  </div>
+</header>
+
+<!-- NEWS -->
+<section>
+  <div class="section-title">
+    <h2>Latest News</h2>
+    <p>Stay updated with everything Taylor Swift</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>New Album Era Insights</h3>
+      <p>Explore fan theories, symbolism, and creative direction behind Taylor Swift’s latest releases.</p>
+    </div>
+    <div class="card">
+      <h3>Tour & Event Updates</h3>
+      <p>Concert dates, fan meetups, and exclusive Swiftie community events worldwide.</p>
+    </div>
+    <div class="card">
+      <h3>Behind the Lyrics</h3>
+      <p>Deep dives into lyrics and storytelling that define Taylor Swift’s songwriting legacy.</p>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES & EBOOKS -->
+<section>
+  <div class="section-title">
+    <h2>Courses & Ebooks</h2>
+    <p>Learn, explore, and celebrate Taylor Swift’s artistry</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>The Evolution of Taylor Swift</h3>
+      <p>From country beginnings to global icon — a complete fan-focused course.</p>
+      <div class="price">$29</div>
+    </div>
+    <div class="card">
+      <h3>Understanding Taylor Swift’s Lyrics</h3>
+      <p>A deep analysis of storytelling, symbolism, and emotional themes.</p>
+      <div class="price">$19</div>
+    </div>
+    <div class="card">
+      <h3>The Swiftie Handbook (eBook)</h3>
+      <p>The ultimate guide to eras, albums, fan culture, and hidden meanings.</p>
+      <div class="price">$15</div>
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNITY -->
+<section>
+  <div class="community">
+    <h2>Fan Community</h2>
+    <p>
+      Swifties Hub is more than a website — it’s a space where fans share thoughts,
+      theories, memories, and celebrate the music that connects us all.
+    </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 Swifties Hub · Fan-Created Community · Educational & Editorial Content
+</footer>
+
+</body>
+</html>
